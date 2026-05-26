@@ -1,0 +1,6 @@
+**/.terraform/providers/
+*.tfstate
+*.tfstate.*
+dist/
+tmp/
+*.log

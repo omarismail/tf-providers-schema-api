@@ -1,0 +1,17 @@
+{
+  "prefix": "v1",
+  "providers": [
+    {
+      "source": "hashicorp/random",
+      "version": "3.6.2"
+    },
+    {
+      "source": "hashicorp/tls",
+      "version": "4.0.5"
+    },
+    {
+      "source": "hashicorp/aws",
+      "version": "5.31.0"
+    }
+  ]
+}
